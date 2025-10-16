@@ -15,3 +15,5 @@ wheels/
 
 # output file's folder
 images/
+resources/flower_images
+*.pt
